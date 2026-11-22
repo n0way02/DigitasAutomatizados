@@ -3,9 +3,9 @@
   "Name": "Digitas Automatizados",
   "InternalName": "KeyboundTyper",
   "AssemblyVersion": "1.6.5.0",
-  "Description": "Digitação automática inteligente e de alto desempenho para o minigame Keybound Brawler do Gold Saucer.",
+  "Description": "Smart, high-performance auto-typer and Auto-Loop farmer for the Gold Saucer Keybound Brawler minigame (FFXIV x FFVII).",
   "ApplicableVersion": "any",
-  "Punchline": "Auto-typer inteligente para o evento Keybound Brawler.",
+  "Punchline": "Smart auto-typer for the Keybound Brawler minigame.",
   "IconUrl": "https://raw.githubusercontent.com/n0way02/DigitasAutomatizados/main/images/icon.png",
   "DalamudApiLevel": 15
 }
