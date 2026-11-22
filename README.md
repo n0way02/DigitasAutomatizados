@@ -14,9 +14,9 @@ Plugin nativo para **FFXIV (Dalamud)** projetado para automatizar, otimizar e fa
 2. No chat do jogo, digite `/xlplugins` e pressione Enter.
 3. Clique no ícone de engrenagem ⚙️ (**Configurações**).
 4. Vá até a aba **Experimental**.
-5. Em **Custom Plugin Repositories** (Repositórios de Plugins Personalizados), cole o seguinte link no campo de texto:
+5. Em **Custom Plugin Repositories** (Repositórios de Plugins Personalizados), cole o seguinte link no campo de texto (repositório unificado com todos os meus plugins):
    ```text
-   https://raw.githubusercontent.com/n0way02/DigitasAutomatizados/main/pluginmaster.json
+   https://raw.githubusercontent.com/n0way02/DalamudPlugins/main/pluginmaster.json
    ```
 6. Clique no botão de **`+`** (adicionar) e depois em **Salvar e Fechar** (Save and Close).
 7. Na janela de plugins, busque por **Digitas Automatizados** e clique em **Instalar** (ou **Atualizar**)!
