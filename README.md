@@ -1,71 +1,52 @@
 <p align="center">
-  <img src="images/icon.png" width="160" height="160" alt="Digitas Automatizados Icon" />
+  <img src="images/icon.png" alt="Digitas Automatizados Icon" width="128" height="128" />
 </p>
 
-# ⚡ Digitas Automatizados (Keybound Typer)
+<h1 align="center">Digitas Automatizados (KeyboundTyper)</h1>
 
-[![Dalamud API 15](https://img.shields.io/badge/Dalamud-API%2015-blue.svg)](https://dalamud.dev/)
-[![Ko-fi Support](https://img.shields.io/badge/Support%20me-Ko--fi-ff5e5b.svg)](https://ko-fi.com/n0way02)
+<p align="center">
+  <strong>Smart Auto-Typer &amp; Auto-Loop Farmer for the Gold Saucer Keybound Brawler Minigame</strong><br/>
+  High-performance automated typing and hands-free MGP farming for the FFXIV × FFVII Keybound Brawler minigame.
+</p>
 
-Native **FFXIV (Dalamud)** plugin designed to automate, optimize, and farm the **Keybound Brawler** minigame in the Gold Saucer (FFXIV × FFVII collaboration).
+<p align="center">
+  <a href="https://n0wayplugins.discloud.app"><img src="https://img.shields.io/badge/Hub-n0way_Plugins-6410C9?style=for-the-badge" alt="n0way Plugins Hub" /></a>
+  <img src="https://img.shields.io/badge/Dalamud-API_15-FFE600?style=for-the-badge" alt="API 15" />
+  <a href="https://ko-fi.com/n0way02"><img src="https://img.shields.io/badge/Support-Ko--fi-FF5E5B?style=for-the-badge&logo=ko-fi&logoColor=white" alt="Ko-fi" /></a>
+  <a href="https://github.com/n0way02/DigitasAutomatizados/issues/new"><img src="https://img.shields.io/badge/Report-Issue-24292F?style=for-the-badge&logo=github&logoColor=white" alt="Report Issue" /></a>
+</p>
 
 ---
 
-## 📥 How to Install (Dalamud)
+## Features
 
-1. Launch FFXIV with Dalamud / XIVLauncher active.
-2. In-game, type `/xlsettings` in chat and press Enter.
-3. Go to the **Experimental** tab.
-4. Under **Custom Plugin Repositories**, paste the unified repository URL below:
-   ```text
-   https://raw.githubusercontent.com/n0way02/DalamudPlugins/main/pluginmaster.json
+- **Smart Auto-Typer:** Reads live Keybound Brawler prompts and types accurately with configurable speed and timing.
+- **Auto-Loop MGP Farmer:** Automatically re-queues and loops Keybound Brawler matches hands-free.
+- **Lightweight & Standalone:** Also available as a built-in module inside **[FrenzyTweaks](https://github.com/n0way02/FrenzyTweaks)**.
+
+---
+
+## Installation
+
+1. In-game, type `/xlsettings` and open the **Experimental** tab.
+2. Under **Custom Plugin Repositories**, add:
    ```
-5. Click the **`+`** button to add it, then click **Save and Close**.
-6. Open the Plugin Installer (`/xlplugins`), search for **Digitas Automatizados**, and click **Install** (or **Update**).
+   https://n0wayplugins.discloud.app/repo.json
+   ```
+3. Click **`+`** and **Save**.
+4. Open `/xlplugins`, search for **Digitas Automatizados**, and install!
 
 ---
 
-## ⌨️ Commands
+## Commands
 
 | Command | Description |
-| :--- | :--- |
-| `/digitas`, `/kbtyper`, or `/kbt` | Open or close the main control and settings window |
-| `/kbttoggle` | Toggle the Auto-Typer ON/OFF |
-| `/digitasloop` or `/kbtloop` | Instantly toggle **Auto-Loop Farm** mode ON/OFF |
+| --- | --- |
+| `/kbtyper` | Open or close Digitas Automatizados |
+| `/kbtloop` or `/digitasloop` | Toggle Auto-Loop Farm |
 
 ---
 
-## 🔄 Automated Auto-Loop Farm
+## Support & More Plugins
 
-Let the plugin farm consecutive matches completely hands-free:
-
-1. Stand near the **Keybound Registrar** NPC in the Gold Saucer (X: 5.8, Y: 6.0).
-2. In the **Auto-Loop (Farm)** tab, choose the number of matches (or enable **Infinite** mode) and click **Start Auto-Loop**.
-3. The plugin will automatically:
-   - Interact with the `Keybound Registrar` NPC;
-   - Confirm the registration prompt;
-   - Accept the duty pop (`Duty Ready / Commence`);
-   - Handle typing inside the arena while prioritizing key targets and avoiding gaze mechanics;
-   - Leave the arena immediately once the match ends (no need to wait 50 seconds);
-   - Repeat the full cycle automatically upon returning to the Gold Saucer until your target count is reached!
-
----
-
-## ✨ Features
-
-- 🔄 **Full Auto-Loop Cycle**: 100% automated queueing, accepting, playing, and exiting with a match counter.
-- 🎯 **Smart Target Priority**: Automatically prioritizes critical mechanics such as *Reflective Barrier* and enemy casts.
-- 👁️ **Gaze Detection**: Automatically pauses typing during gaze/forbidden cast mechanics to prevent deaths and penalties.
-- 🛡️ **Anti-Cast Filter**: Ignores enemy cast bar names and focuses strictly on damage and mechanic-resolution words.
-- 🚀 **Safe Human Preset**: Tuned natural delay variations for reliable, smooth performance.
-- 🪟 **Mini HUD Mode**: Toggle between the full configuration window and a compact floating Mini HUD.
-- 🌐 **Bilingual UI**: Built-in support for both **English** and **Portuguese (BR)** with one-click switching.
-- ☕ **Developer Support**: Quick Ko-fi link built right into the header.
-
----
-
-## ☕ Support the Project
-
-If this plugin helped you farm MGP or titles faster, consider buying me a coffee!
-
-[![Ko-fi](https://img.shields.io/badge/Ko--fi-Support%20on%20Ko--fi-ff5e5b?style=for-the-badge&logo=ko-fi&logoColor=white)](https://ko-fi.com/n0way02)
+Part of the **[n0way Plugins](https://n0wayplugins.discloud.app)** collection. If you enjoy this plugin, consider supporting development on **[Ko-fi](https://ko-fi.com/n0way02)**!
