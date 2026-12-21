@@ -72,7 +72,8 @@ public sealed class MainWindow : Window, IDisposable
         var langBtnWidth = 55f;
         var minBtnWidth = 72f;
         var spacing = 6f;
-        var offset = availWidth - (donateBtnWidth + langBtnWidth + minBtnWidth + spacing * 2);
+        var bugBtnWidth = 66f;
+        var offset = availWidth - (donateBtnWidth + langBtnWidth + bugBtnWidth + minBtnWidth + spacing * 3);
         if (offset > 0)
         {
             ImGui.SetCursorPosX(ImGui.GetCursorPosX() + offset);
@@ -90,6 +91,21 @@ public sealed class MainWindow : Window, IDisposable
         if (ImGui.IsItemHovered())
         {
             ImGui.SetTooltip(T("Alternar entre janela completa e Mini HUD compacto flutuante.", "Toggle between full window and floating compact Mini HUD."));
+        }
+
+        ImGui.SameLine();
+
+        // Report Bug Button
+        ImGui.PushStyleColor(ImGuiCol.Button, new Vector4(0.25f, 0.28f, 0.35f, 0.8f));
+        ImGui.PushStyleColor(ImGuiCol.ButtonHovered, new Vector4(0.72f, 0.22f, 0.22f, 1.0f));
+        if (ImGui.Button(T("Bug", "Bug"), new Vector2(bugBtnWidth, 24)))
+        {
+            try { Process.Start(new ProcessStartInfo("https://github.com/n0way02/DigitasAutomatizados/issues/new") { UseShellExecute = true }); } catch { }
+        }
+        ImGui.PopStyleColor(2);
+        if (ImGui.IsItemHovered())
+        {
+            ImGui.SetTooltip(T("Abrir GitHub Issues para reportar um bug ou sugerir melhoria", "Open GitHub Issues to report a bug or suggest a feature"));
         }
 
         ImGui.SameLine();
